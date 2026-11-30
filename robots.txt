@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drbeast131999.github.io/teamfight-manager-2-qq5p/sitemap.xml
